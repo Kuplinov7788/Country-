@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Guess Nationality by Name — Demo</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card" role="main" aria-labelledby="title">
+        <h1 id="title">Guess Nationality by Name</h1>
+
+        <div class="search-row" aria-hidden="false">
+          <input
+            id="nameInput"
+            type="text"
+            placeholder="farrux"
+            aria-label="Name to guess"
+          />
+          <button id="submitBtn" class="btn">Submit</button>
+        </div>
+
+        <div class="subtitle">Possible Nationalities:</div>
+
+        <ul id="results" class="list" aria-live="polite">
+          <li class="title"></li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="./sript.js"></script>
+  </body>
+</html>
